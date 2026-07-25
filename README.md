@@ -112,7 +112,7 @@ Additional experiments include:
 
 The complete implementation is contained in a single Jupyter notebook:
 
-
+```text
 drug-discovery/
 ├── drug_discovery_project.ipynb
 ├── README.md
